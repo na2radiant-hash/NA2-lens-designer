@@ -4,6 +4,10 @@ Code behind the figures of the NA2 omnidirectional collimating-lens paper: the l
 the ray-trace checks (collection efficiency, collimation) and the fabrication-tolerance Monte Carlo
 of the supplementary figure. One script, no input files.
 
+`paper_calculations/` holds the calculations added for the revised paper (Python and MATLAB): transmission
+with a realistic coating, fiber coupling, figure errors, emitters away from the focus, and full-wave
+simulations of the first element. See its `README.md`.
+
 ## Run the paper simulations
 
 ```matlab

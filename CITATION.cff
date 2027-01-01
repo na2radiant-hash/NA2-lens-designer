@@ -6,11 +6,12 @@ authors:
   - family-names: Porat
     given-names: Dan
     affiliation: Tel Aviv University
-version: "1.1"
-date-released: "2026-10-11"
+version: "1.2"
+date-released: "2027-01-01"
 repository-code: https://github.com/na2radiant-hash/NA2-lens-designer
 abstract: >-
   Config-driven design, ray-trace validation, vendor export and paper figures of the NA2
   omnidirectional collimating lens (MATLAB), including the fabrication-tolerance check of
-  the supplementary figure.
+  the supplementary figure, and the transmission, fiber-coupling and full-wave calculations
+  of the revised paper (Python).
 license: CC-BY-4.0
